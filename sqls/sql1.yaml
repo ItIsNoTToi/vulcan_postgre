@@ -1,0 +1,6 @@
+urlPath: /getdata/:userId
+request:
+  - fieldName: userId
+    fieldIn: path
+profiles:
+  - pg

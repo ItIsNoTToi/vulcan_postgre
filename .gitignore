@@ -1,0 +1,67 @@
+# ========================================
+# Node.js & Vulcan / Evidence project
+# ========================================
+
+# Node modules
+node_modules/
+.npm/
+.yarn/
+.pnpm-store/
+
+# Build output
+dist/
+build/
+.cache/
+.vite/
+.evidence/
+.vulcan/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# IDE and editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS-specific junk
+*.tmp
+*.bak
+*.old
+
+# Coverage & test results
+coverage/
+*.lcov
+jest-cache/
+jest-html-reporters-*
+
+# Vulcan SQL cache or metadata
+profiles.yaml
+.vulcan-*
+.cache/
+
+# Optional: ignore database credentials
+*.db
+*.sqlite
+*.sqlite3
+
+# Optional: ignore Evidence data outputs
+data/
+output/
+reports/
